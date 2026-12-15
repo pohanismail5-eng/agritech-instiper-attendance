@@ -8,11 +8,14 @@ export default defineConfig({
   base: './',
   build: {
     outDir: 'dist',
-    assetsDir: 'assets',
+    assetsDir: '',
     sourcemap: false
   },
   server: {
     port: 5173,
-    host: true
+    host: true,
+    watch: {
+      ignored: ['**/*.pdf', '**/dist/**']
+    }
   }
 });
